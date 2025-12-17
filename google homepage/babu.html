@@ -1,0 +1,149 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 100vh;
+    }
+
+    /* Top Right Links */
+    .top-links {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        padding: 15px 20px;
+        font-size: 14px;
+    }
+
+    .top-links a {
+        margin-left: 15px;
+        color: #3c4043;
+        text-decoration: none;
+    }
+
+    .top-links a:hover {
+        text-decoration: underline;
+    }
+
+    /* Google Logo */
+    .logo {
+        margin-top: 120px;
+        margin-bottom: 20px;
+    }
+
+    /* Search Box */
+    .search-box {
+        width: 580px;
+        max-width: 90%;
+        height: 44px;
+        border: 1px solid #dfe1e5;
+        border-radius: 24px;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+        transition: box-shadow 0.2s ease;
+    }
+
+    .search-box:hover {
+        box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    }
+
+    .search-box input {
+        width: 100%;
+        border: none;
+        outline: none;
+        font-size: 16px;
+    }
+
+    /* Buttons Row */
+    .buttons {
+        margin-top: 25px;
+    }
+
+    .buttons button {
+        background: #f8f9fa;
+        border: 1px solid #f8f9fa;
+        padding: 10px 18px;
+        border-radius: 4px;
+        margin: 5px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .buttons button:hover {
+        border: 1px solid #dadce0;
+    }
+
+    /* Footer */
+    footer {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        background: #f2f2f2;
+        padding: 15px 30px;
+        font-size: 14px;
+        color: #70757a;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    footer .links a {
+        margin-right: 20px;
+        color: #70757a;
+        text-decoration: none;
+    }
+
+    footer .links a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- Top Right Links -->
+    <div class="top-links">
+        <a href="#">Gmail</a>
+        <a href="#">Images</a>
+    </div>
+
+    <!-- Logo -->
+    <img class="logo" src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" width="272" alt="Google Logo">
+
+    <!-- Search Box -->
+    <div class="search-box">
+        <input type="text" placeholder="Search Google or type a URL">
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button>Google Search</button>
+        <button>I'm Feeling Lucky</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="links">
+            <a href="#">About</a>
+            <a href="#">Advertising</a>
+            <a href="#">Business</a>
+        </div>
+        <div class="links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Settings</a>
+        </div>
+    </footer>
+
+</body>
+</html>
